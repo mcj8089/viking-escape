@@ -1,0 +1,94 @@
+GAME: Viking Escape
+SITE: pipygames.com
+CATEGORY: Action / Endless Runner · Arcade · Casual
+PLATFORM: Web (HTML5 / Canvas 2D, desktop + mobile browser, fully playable offline)
+LANGUAGE: English by default; Chinese via ACTIVE_LANG in config/locales.js (or ?lang=zh).
+          There is no language switch button inside the game.
+ENGINE: Canvas 2D (faux-3D multi-layer parallax) + fixed-step physics.
+        All art, audio and code are original to this project.
+
+■ OVERVIEW
+Viking Escape is a three-minute stampede on a bad-tempered war boar.
+You play a Viking raider riding out of the goblin horde's reach: charge down
+the Sunlit Trail, burst through the Deep Thicket, and break into the Tyrant
+Glade before the sun goes down. The boar never stops. Neither do the goblins.
+
+Every run is exactly 180 seconds. The longer you survive, the faster the world
+scrolls and the darker the sky gets. The road is split into three zones:
+Sunlit Trail (warm-up: melee goblins and carnivorous plants), Deep Thicket
+(archers and flying bomb-throwers join in, more floating ledges), Tyrant Glade
+(the last 60 seconds — the Cyclops Tyrant blocks the way).
+Reach the end and you have ESCAPED. Run out of health and you are CAUGHT.
+
+Everything you see was drawn for this game: the boar-riding Viking, four goblin
+types, the Cyclops Tyrant, the turf-and-rock terrain, six parallax forest
+layers and the shifting daylight. Nothing is assembled out of lines, circles or
+rectangles. The music and sound effects are synthesised from scratch for this
+project — no assets were taken from the original game.
+
+■ LEVEL RHYTHM AND DIFFICULTY
+- Terrain alternates between two beats: RISING ISLAND CHAINS (four to five
+  floating ledges climbing upward, laced with a coin ridge that pays off if you
+  commit to the climb) and CANYONS (the ground simply stops; one or two
+  stepping islands are all you get, and a fall costs health).
+- Spawn density ramps with the clock and so does the on-screen cap. After the
+  first 20 seconds ELITE GOBLINS start mixing in: 1.8x health, a golden aura,
+  and they hold their post instead of chasing — so you have to decide whether
+  to go around them or spend ammo clearing them.
+- The run is not flat: you climb, you leap gaps, you drop back down, and the
+  camera rises with you. Both the ground and the parallax move, so no stretch
+  of the run feels like the same height repeated.
+
+■ HOW TO PLAY
+1. The boar runs by itself. You control the pace: hold D / Right to sprint,
+   hold A / Left to brake, release to cruise.
+2. W / Up / Space to jump. Land detection includes coyote time and jump
+   buffering, so the jump never eats your input. Grassy ledges hold coin
+   trails and gems.
+3. S / Down to duck: lower your hitbox under arrows and bombs, or slip
+   beneath low ledges.
+4. J / K / Enter to throw. The default is a throwing axe (straight line,
+   pierces), Q swaps to a fire flask (arc + splash on impact). Ammo is
+   limited — grab axe bundles off the ground.
+5. Kills build a combo multiplier; the higher the multiplier, the more each
+   kill is worth.
+6. Pits do not kill you outright: you lose health and get tossed back onto
+   the ground ahead. The run keeps going; your health bar pays for it.
+7. Pickups: coins (coin count), gems (big score), hearts (heal), shields
+   (brief immunity), axe bundles (ammo).
+8. At 1:58 the Cyclops Tyrant arrives. It slams up close, hurls rocks from
+   range and charges through the mid distance; below 55% health it goes
+   berserk and speeds up. Kill it and the horde drops a field of coins.
+9. Scoring: escape bonus = 600 + remaining health ratio x 900 + coins x 2,
+   plus kills and pickups along the way. Your best run is saved locally.
+
+■ CONTROLS
+Keyboard: A/D or Left/Right sprint & brake · W/Up/Space jump · S/Down duck ·
+          J/K/Enter attack · Q/E swap weapon · Esc/P pause · M mute
+Touch: left thumb pad (sprint / brake) · right cluster (jump, duck, axe,
+       swap weapon)
+
+■ HIGHLIGHTS
+- Six parallax layers (sky / distant haze hills / mid forest / near props /
+  ground / foreground foliage), drifting cloud shadows, fireflies and falling
+  leaves, plus a daylight cycle that shifts as the run progresses
+- Three zones with their own palette, spawn weights and music; the boss fight
+  locks the camera into an arena so the giant cannot be outrun
+- First-time tutorial with three animated demos (finger drag, key press, axe
+  throw), skippable and replayable from Settings
+- Live hints: pickups, pit edges and the boss bar all use breathing highlights
+  and pointer arrows
+- English + Chinese, nine-platform share card with nickname and QR code,
+  domain lock, ad slots wired but disabled by default
+- Local save: best score, best distance, lifetime coins, runs and settings
+
+■ SEO KEYWORDS
+viking escape, viking runner, endless runner game, html5 game, browser game,
+arcade runner, war boar, goblin, cyclops boss, three minute run, free web game,
+no download game, play in browser, offline html5 game
+
+■ COPYRIGHT
+All art, sound effects, music, level design and code are original to this
+project (AI-generated art was chroma-keyed, sliced, normalised and cleaned of
+generation watermarks). No assets from the original game are used.
+Engine: Canvas 2D. No third-party runtime dependencies; runs fully offline.

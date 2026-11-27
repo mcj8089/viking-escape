@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#2f5d3a">
+<title>Viking Escape — Ride or Be Caught!</title>
+
+<!-- Open Graph / 社媒富媒体预览 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="pipygames.com">
+<meta property="og:title" content="Viking Escape — Ride or Be Caught!">
+<meta property="og:description" content="Gallop through the goblin horde on your war boar, hurl throwing axes, and reach the glade before the sun sets. A hand-painted 3-minute escape run.">
+<meta property="og:image" content="https://pipygames.com/assets/images/cover.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="720">
+<meta property="og:url" content="https://pipygames.com/">
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Viking Escape — Ride or Be Caught!">
+<meta name="twitter:description" content="Three minutes. One war boar. A forest full of goblins. How far can you ride?">
+<meta name="twitter:image" content="https://pipygames.com/assets/images/cover.png">
+
+<link rel="icon" type="image/png" href="assets/images/ui_logo.png">
+<link rel="apple-touch-icon" href="assets/images/ui_logo.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="src/sdk/sdk-styles.css" />
+</head>
+<body>
+
+<div id="stage">
+  <canvas id="game" width="1920" height="1080"></canvas>
+  <div id="ui"></div>
+</div>
+
+<!-- 开屏：站点网址 + 健康游戏忠告 + 品牌 Logo + 进度条
+     （静态写在 HTML 里，JS 还没解析完就能看到，不会出现白屏） -->
+<div id="bootSplash" class="boot">
+  <div class="boot-glow"></div>
+  <div class="boot-inner">
+    <div class="splash-url">pipygames.com</div>
+    <img class="logo" src="assets/images/ui_logo.png" alt="Viking Escape">
+    <p class="splash-health"></p>
+    <div class="loadwrap">
+      <div class="loadbar">
+        <div class="loadfill"></div>
+        <div class="loadshine"></div>
+      </div>
+      <div class="loadmeta">
+        <span class="loadlabel-text">Loading</span>
+        <span class="loadpct">0%</span>
+      </div>
+    </div>
+  </div>
+  <div class="boot-foot">© pipygames.com · All assets generated for this project</div>
+</div>
+
+<!-- 公共 SDK：先于模块脚本就绪，游戏内通过 window.GameSDK 调用 -->
+<script src="src/sdk/sdk.config.js"></script>
+<script src="src/sdk/gamesdk.js"></script>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "./lib/three.module.js"
+  }
+}
+</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
